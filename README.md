@@ -1,3 +1,4 @@
 # clo-sket
 
-Link: https://data.mendeley.com/datasets/jt533nkhsf/2
+**Citation**
+Arnia, Fitri (2020), “Clo-Sket”, Mendeley Data, V2, doi: 10.17632/jt533nkhsf.2
