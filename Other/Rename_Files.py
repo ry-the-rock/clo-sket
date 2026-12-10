@@ -4,8 +4,21 @@ import sys
 def rename(type_path, group, type):
 
     for file in os.listdir(type_path):
-        prefix = '-'.join((group, type))
-        new_name = '-'.join((prefix, file.replace('10', '0').replace('_', '-')))
+        prefix = '_'.join((group, type))
+
+        numbers = file[:-4]
+        numbers = numbers.replace('-','_')
+        numbers_list = numbers.split('_')
+        numbers_list = numbers_list[-(len(numbers_list)-(len(numbers_list)-2)):]
+        numbers_list[0] = numbers_list[0].replace("10", "0")
+        numbers_list[1] = numbers_list[1].replace("10", "0")
+
+        suffix = '_'.join(numbers_list)
+        suffix.replace("10", "0")
+
+        new_name = '_'.join((prefix, suffix))
+        new_name = new_name + ".tif"
+
         os.replace(os.path.join(type_path, file), os.path.join(type_path, new_name))
 
 

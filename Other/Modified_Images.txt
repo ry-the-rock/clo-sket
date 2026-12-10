@@ -1,0 +1,439 @@
+FULL_BODY
+    DRESS
+        Full-Body_Dress_0_1.tif
+        Full-Body_Dress_0_2.tif
+        Full-Body_Dress_0_3.tif
+        Full-Body_Dress_0_9.tif
+
+        Full-Body_Dress_1_1.tif
+        Full-Body_Dress_1_2.tif
+        Full-Body_Dress_1_3.tif
+        Full-Body_Dress_1_6.tif
+
+        Full-Body_Dress_2_1.tif
+        Full-Body_Dress_2_2.tif
+        Full-Body_Dress_2_3.tif
+
+        Full-Body_Dress_3_1.tif
+        Full-Body_Dress_3_2.tif
+        Full-Body_Dress_3_3.tif
+
+        Full-Body_Dress_4_1.tif
+        Full-Body_Dress_4.2.tif
+        Full-Body_Dress_4_3.tif
+
+        Full-Body_Dress_5_0.tif
+        Full-Body_Dress_5_1.tif
+        Full-Body_Dress_5_2.tif
+        Full-Body_Dress_5_3.tif
+
+        Full-Body_Dress_6_1.tif
+        Full-Body_Dress_6_2.tif
+        Full-Body_Dress_6_3.tif
+
+        Full-Body_Dress_7_1.tif
+        Full-Body_Dress_7_2.tif
+        Full-Body_Dress_7_3.tif
+
+        Full-Body_Dress_8_1.tif
+        Full-Body_Dress_8_2.tif
+        Full-Body_Dress_8_3.tif
+
+        Full-Body_Dress_9_1.tif
+        Full-Body_Dress_9_2.tif
+        Full-Body_Dress_9_3.tif
+
+    JUMPSUIT
+        Full-Body_Jumpsuit_0_1.tif
+        Full-Body_Jumpsuit_0_2.tif
+        Full-Body_Jumpsuit_0_3.tif
+
+        Full-Body_Jumpsuit_1_1.tif
+        Full-Body_Jumpsuit_1_2.tif
+        Full-Body_Jumpsuit_1_3.tif
+        Full-Body_Jumpsuit_1_5.tif
+
+        Full-Body_Jumpsuit_2_1.tif
+        Full-Body_Jumpsuit_2_2.tif
+        Full-Body_Jumpsuit_2_3.tif
+
+        Full-Body_Jumpsuit_3_2.tif
+        Full-Body_Jumpsuit_3_3.tif
+        Full-Body_Jumpsuit_3_4.tif
+
+        Full-Body_Jumpsuit_4_1.tif
+        Full-Body_Jumpsuit_4_2.tif
+        Full-Body_Jumpsuit_4_3.tif
+
+        Full-Body_Jumpsuit_5_1.tif
+        Full-Body_Jumpsuit_5_2.tif
+        Full-Body_Jumpsuit_5_3.tif
+
+        Full-Body_Jumpsuit_6_1.tif
+        Full-Body_Jumpsuit_6_2.tif
+        Full-Body_Jumpsuit_6_3.tif
+        Full-Body_Jumpsuit_6_9.tif
+        
+        Full-Body_Jumpsuit_7_1.tif
+        Full-Body_Jumpsuit_7_2.tif
+        Full-Body_Jumpsuit_7_3.tif
+
+        Full-Body_Jumpsuit_8_1.tif
+        Full-Body_Jumpsuit_8_2.tif
+
+        Full-Body_Jumpsuit_9_2.tif
+        Full-Body_Jumpsuit_9_3.tif
+        Full-Body_Jumpsuit_9_6.tif
+
+OUTERWEAR
+    CARDIGAN
+        Outerwear_Cardigan_0_0.tif
+        Outerwear_Cardigan_1_1.tif
+        Outerwear_Cardigan_1_3.tif
+
+        Outerwear_Cardigan_1_1.tif
+        Outerwear_Cardigan_1_2.tif
+        Outerwear_Cardigan_1_3.tif
+        Outerwear_Cardigan_1_6.tif
+
+        Outerwear_Cardigan_2_1.tif
+        Outerwear_Cardigan_2_2.tif
+        Outerwear_Cardigan_2_3.tif
+
+        Outerwear_Cardigan_3_1.tif
+        Outerwear_Cardigan_3_2.tif
+        Outerwear_Cardigan_3_3.tif
+
+        Outerwear_Cardigan_4_1.tif
+        Outerwear_Cardigan_4_2.tif
+        Outerwear_Cardigan_4_3.tif
+
+        Outerwear_Cardigan_5_1.tif
+        Outerwear_Cardigan_5_2.tif
+
+        Outerwear_Cardigan_6_1.tif
+        Outerwear_Cardigan_6_2.tif
+        Outerwear_Cardigan_6_3.tif
+
+        Outerwear_Cardigan_7_1.tif
+        Outerwear_Cardigan_7_2.tif
+        Outerwear_Cardigan_7_3.tif
+
+        Outerwear_Cardigan_8_1.tif
+        Outerwear_Cardigan_8_2.tif
+        Outerwear_Cardigan_8_3.tif
+
+        Outerwear_Cardigan_9_1.tif
+        Outerwear_Cardigan_9_2.tif
+
+    HOODIE
+        Outerwear_Hoodie_0_1.tif
+        Outerwear_Hoodie_0_2.tif
+        Outerwear_Hoodie_0_3.tif
+
+        Outerwear_Hoodie_1_1.tif
+        Outerwear_Hoodie_1_2.tif
+        Outerwear_Hoodie_1_3.tif
+
+        Outerwear_Hoodie_2_1.tif
+        Outerwear_Hoodie_2_2.tif
+        Outerwear_Hoodie_2_3.tif
+
+        Outerwear_Hoodie_3_1.tif
+        Outerwear_Hoodie_3_2.tif
+        Outerwear_Hoodie_3_3.tif
+        Outerwear_Hoodie_3_6.tif
+
+        Outerwear_Hoodie_4_1.tif
+        Outerwear_Hoodie_4_2.tif
+        Outerwear_Hoodie_4_3.tif
+        Outerwear_Hoodie_4_9.tif
+
+        Outerwear_Hoodie_5_1.tif
+        Outerwear_Hoodie_5_2.tif
+        Outerwear_Hoodie_5_3.tif
+
+        Outerwear_Hoodie_6_1.tif
+        Outerwear_Hoodie_6_2.tif
+
+        Outerwear_Hoodie_7_1.tif
+        Outerwear_Hoodie_7_2.tif
+        Outerwear_Hoodie_7_3.tif
+
+        Outerwear_Hoodie_8_1.tif
+        Outerwear_Hoodie_8_2.tif
+        Outerwear_Hoodie_8_3.tif
+
+        Outerwear_Hoodie_9_1.tif
+        Outerwear_Hoodie_9_2.tif
+        Outerwear_Hoodie_9_3.tif
+
+    JACKET
+        Outerwear_Jacket_0_1.tif
+        Outerwear_Jacket_0_2.tif
+        Outerwear_Jacket_0_3.tif
+        
+        Outerwear_Jacket_1_1.tif
+        Outerwear_Jacket_1_2.tif
+        Outerwear_Jacket_1_3.tif
+        Outerwear_Jacket_1_6.tif
+
+        Outerwear_Jacket_2_0.tif
+        Outerwear_Jacket_2_1.tif
+        Outerwear_Jacket_2_2.tif
+        Outerwear_Jacket_2_3.tif
+
+        Outerwear_Jacket_3_1.tif
+        Outerwear_Jacket_3_2.tif
+        Outerwear_Jacket_3_3.tif
+
+        Outerwear_Jacket_4_1.tif
+        Outerwear_Jacket_4_2.tif
+        Outerwear_Jacket_4_3.tif
+
+        Outerwear_Jacket_5_1.tif
+        Outerwear_Jacket_5_2.tif
+        Outerwear_Jacket_5_3.tif
+
+        Outerwear_Jacket_6_1.tif
+        Outerwear_Jacket_6_2.tif
+        Outerwear_Jacket_6_3.tif
+
+        Outerwear_Jacket_7_1.tif
+        Outerwear_Jacket_7_2.tif
+        Outerwear_Jacket_7_3.tif
+
+        Outerwear_Jacket_8_1.tif
+        Outerwear_Jacket_8_2.tif
+        Outerwear_Jacket_8_3.tif
+
+        Outerwear_Jacket_9_1.tif
+        Outerwear_Jacket_9_2.tif
+        Outerwear_Jacket_9_3.tif
+        
+    SUIT
+        Outerwear_Suit_0_1.tif
+        Outerwear_Suit_0_2.tif
+        Outerwear_Suit_0_3.tif
+
+        Outerwear_Suit_1_1.tif
+        Outerwear_Suit_1_2.tif
+        Outerwear_Suit_1_3.tif
+        Outerwear_Suit_1_5.tif
+        Outerwear_Suit_1_6.tif
+
+        Outerwear_Suit_2_1.tif
+        Outerwear_Suit_2_2.tif
+        Outerwear_Suit_2_3.tif
+
+        Outerwear_Suit_3_0.tif
+        Outerwear_Suit_3_1.tif
+        Outerwear_Suit_3_2.tif
+        Outerwear_Suit_3_3.tif
+
+        Outerwear_Suit_4_1.tif
+        Outerwear_Suit_4_2.tif
+        Outerwear_Suit_4_3.tif
+
+        Outerwear_Suit_5_1.tif
+        Outerwear_Suit_5_2.tif
+        Outerwear_Suit_5_3.tif
+
+        Outerwear_Suit_6_1.tif
+        Outerwear_Suit_6_2.tif
+        Outerwear_Suit_6_3.tif
+
+        Outerwear_Suit_7_1.tif
+        Outerwear_Suit_7_2.tif
+        Outerwear_Suit_7_3.tif
+        Outerwear_Suit_7_9.tif
+
+        Outerwear_Suit_8_1.tif
+        Outerwear_Suit_8_2.tif
+        Outerwear_Suit_8_3.tif
+        Outerwear_Suit_8_6.tif
+
+        Outerwear_Suit_9_1.tif
+        Outerwear_Suit_9_2.tif
+        Outerwear_Suit_9_3.tif
+
+PANTS
+    BERMUDA
+        no edits needed
+
+    FLARE
+        Pants_Flare_0_1.tif
+        Pants_Flare_0_2.tif
+        Pants_Flare_0_3.tif
+
+        Pants_Flare_1_1.tif
+        Pants_Flare_1_2.tif
+        Pants_Flare_1_3.tif
+        Pants_Flare_1_6.tif
+
+        Pants_Flare_2_1.tif
+        Pants_Flare_2_2.tif
+        Pants_Flare_2_3.tif
+
+        Pants_Flare_3_1.tif
+        Pants_Flare_3_2.tif
+        Pants_Flare_3_3.tif
+        Pants_Flare_3_9.tif
+
+        Pants_Flare_4_1.tif
+        Pants_Flare_4_2.tif
+        Pants_Flare_4_3.tif
+
+        Pants_Flare_5_1.tif
+        Pants_Flare_5_2.tif
+        Pants_Flare_5_3.tif
+        
+        Pants_Flare_6_1.tif
+        Pants_Flare_6_2.tif
+        Pants_Flare_6_3.tif
+
+        Pants_Flare_7_0.tif
+        Pants_Flare_7_1.tif
+        Pants_Flare_7_2.tif
+        Pants_Flare_7_3.tif
+
+        Pants_Flare_8_1.tif
+        Pants_Flare_8_2.tif
+        Pants_Flare_8_3.tif
+
+        Pants_Flare_9_1.tif
+        Pants_Flare_9_2.tif
+        Pants_Flare_9_3.tif
+
+    HAREM
+        Pants_Harem_0_1.tif
+        Pants_Harem_0_2.tif
+        Pants_Harem_0_3.tif
+
+        Pants_Harem_2_2.tif
+
+        Pants_Harem_3_1.tif
+        Pants_Harem_3_2.tif
+        Pants_Harem_3_3.tif
+
+        Pants_Harem_4_1.tif
+        Pants_Harem_4_2.tif
+        Pants_Harem_4_3.tif
+
+        Pants_Harem_5_1.tif
+        Pants_Harem_5_2.tif
+        Pants_Harem_5_3.tif
+
+        Pants_Harem_6_0.tif
+        Pants_Harem_6_1.tif
+        Pants_Harem_6_2.tif
+        Pants_Harem_6_3.tif
+
+        Pants_Harem_7_1.tif
+        Pants_Harem_7_2.tif
+        Pants_Harem_7_3.tif
+
+        Pants_Harem_8_1.tif
+        Pants_Harem_8_2.tif
+
+        Pants_Harem_9_1.tif
+        Pants_Harem_9_2.tif
+        Pants_Harem_9_3.tif
+
+    SKINNY
+        Pants_Skinny_0_1.tif
+        Pants_Skinny_0_2.tif
+        Pants_Skinny_0_3.tif
+
+        Pants_Skinny_1_2.tif
+        Pants_Skinny_1_3.tif
+        Pants_Skinny_1_6.tif
+        Pants_Skinny_1_9.tif
+
+        Pants_Skinny_2_0.tif
+        Pants_Skinny_2_2.tif
+        Pants_Skinny_2_3.tif
+        Pants_Skinny_2_7.tif
+
+        Pants_Skinny_3_1.tif
+        Pants_Skinny_3_2.tif
+        Pants_Skinny_3_6.tif
+        Pants_Skinny_3_7.tif
+
+        Pants_Skinny_4_1.tif
+        Pants_Skinny_4_2.tif
+        Pants_Skinny_4_3.tif
+
+        Pants_Skinny_5_1.tif
+        Pants_Skinny_5_3.tif
+        Pants_Skinny_5_6.tif
+        Pants_Skinny_5_7.tif
+
+        Pants_Skinny_6_4.tif
+        Pants_Skinny_6_7.tif
+
+        Pants_Skinny_7_1.tif
+        Pants_Skinny_7_2.tif
+        Pants_Skinny_7_3.tif
+
+        Pants_Skinny_8_2.tif
+        Pants_Skinny_8_3.tif
+
+        Pants_Skinny_9_2.tif
+        Pants_Skinny_9_3.tif
+        Pants_Skinny_9_4.tif
+
+    STRAIGHT
+        Pants_Straight_0_1.tif
+        Pants_Straight_0_2.tif
+        Pants_Straight_0_3.tif
+
+        Pants_Straight_1_1.tif
+        Pants_Straight_1_2.tif
+        Pants_Straight_1_3.tif
+        Pants_Straight_1_6.tif
+
+        Pants_Straight_2_1.tif
+        Pants_Straight_2_2.tif
+        Pants_Straight_2_3.tif
+
+        Pants_Straight_3_1.tif
+        Pants_Straight_3_2.tif
+        Pants_Straight_3_3.tif
+
+        Pants_Straight_4_1.tif
+        Pants_Straight_4_2.tif
+        Pants_Straight_4_3.tif
+
+        Pants_Straight_5_1.tif
+        Pants_Straight_5_2.tif
+        Pants_Straight_5_3.tif
+
+        Pants_Straight_6_1.tif
+        Pants_Straight_6_2.tif
+        Pants_Straight_6_3.tif
+        Pants_Straight_6_9.tif
+
+        Pants_Straight_7_1.tif
+        Pants_Straight_7_2.tif
+        Pants_Straight_7_3.tif
+        Pants_Straight_7_7.tif
+
+        Pants_Straight_8_0.tif
+        Pants_Straight_8_1.tif
+        Pants_Straight_8_2.tif
+        Pants_Straight_8_3.tif
+
+        Pants_Straight_9_1.tif
+        Pants_Straight_9_2.tif
+        Pants_Straight_9_3.tif
+
+    WIDE-LEG
+        no edits needed
+
+SHIRT
+    BLOUSE
+        no edits needed
+
+   
+
